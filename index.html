@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R Sports & Cafe — Where Champions Dine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Barlow+Condensed:wght@300;400;600;700;800&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loading">
+  <div class="loading-logo">R</div>
+  <div class="loading-bar"><div class="loading-progress"></div></div>
+  <div class="loading-text">Sports &amp; Cafe</div>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursor-follower"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="logo-emblem">
+      <span class="logo-r">R</span>
+    </div>
+    <div class="logo-text">
+      <span class="logo-name">R CAFE</span>
+      <span class="logo-sub">Sports &amp; Dining</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#sports">Sports</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#reservation" class="nav-cta">Reserve Table</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="hero-bg-img"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-particles" id="particles"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="badge-dot"></div>
+      <span>Chennai's Premier Sports Dining Experience</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="line1">WHERE</span>
+      <span class="line2">Champions</span>
+      <span class="line3">DINE</span>
+    </h1>
+    <div class="hero-divider">
+      <div class="hero-divider-line"></div>
+      <div class="hero-divider-icon">✦</div>
+      <div class="hero-divider-line" style="background: linear-gradient(to left, var(--gold), transparent);"></div>
+    </div>
+    <p class="hero-tagline">Artisanal cuisine, world-class sporting action, and an ambiance crafted for those who expect nothing but the finest.</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-primary">Explore Menu</a>
+      <a href="#reservation" class="btn-secondary">Book a Table</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span class="scroll-text">Discover</span>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-item">
+      <span class="stat-num">50+</span>
+      <span class="stat-label">Menu Items</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">12</span>
+      <span class="stat-label">Live Screens</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">★4.9</span>
+      <span class="stat-label">Rating</span>
+    </div>
+  </div>
+</section>
+
+<!-- SPORTS TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <div class="ticker-item">🏆 IPL Live Screening <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">⚽ UEFA Champions League <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🏏 Cricket World Cup <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🏀 NBA Finals <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🎾 Wimbledon Coverage <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🏎️ Formula 1 Grand Prix <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🥊 Boxing Championship <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🏆 IPL Live Screening <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">⚽ UEFA Champions League <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🏏 Cricket World Cup <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🏀 NBA Finals <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🎾 Wimbledon Coverage <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🏎️ Formula 1 Grand Prix <span class="ticker-sep">◆</span></div>
+    <div class="ticker-item">🥊 Boxing Championship <span class="ticker-sep">◆</span></div>
+  </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+  <span class="section-number">01</span>
+  <div class="about-grid">
+    <div class="about-images reveal-left">
+      <img src="images/2.jpg" alt="R Cafe Interior" class="about-img-main">
+      <img src="images/5.jpg" alt="R Cafe Ambiance" class="about-img-secondary">
+      <div class="about-img-accent">R</div>
+      <div class="about-year-badge">
+        <span class="year-num">2024</span>
+        <span class="year-label">Est.</span>
+      </div>
+    </div>
+    <div class="about-text reveal-right">
+      <div class="section-eyebrow">Our Story</div>
+      <h2 class="section-title">A New Era of <em>Sports Dining</em></h2>
+      <p class="section-desc">R Sports & Cafe redefines the dining experience by seamlessly blending culinary excellence with the electric energy of live sporting events. Set amidst a stunning contemporary interior with lush green accents and warm gold lighting, every visit is an occasion.</p>
+      <div class="about-features">
+        <div class="about-feature">
+          <div class="feature-icon">🏆</div>
+          <div class="feature-title">Live Sports</div>
+          <div class="feature-desc">12 premium HD screens broadcasting all major sporting events.</div>
+        </div>
+        <div class="about-feature">
+          <div class="feature-icon">👨‍🍳</div>
+          <div class="feature-title">Master Chefs</div>
+          <div class="feature-desc">Curated menus crafted by award-winning culinary artists.</div>
+        </div>
+        <div class="about-feature">
+          <div class="feature-icon">🌿</div>
+          <div class="feature-title">Luxury Ambiance</div>
+          <div class="feature-desc">Living wall garden, terrace seating, and private dining pods.</div>
+        </div>
+        <div class="about-feature">
+          <div class="feature-icon">☕</div>
+          <div class="feature-title">Artisan Brews</div>
+          <div class="feature-desc">Specialty coffee, craft cocktails, and premium beverages.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu">
+  <div class="menu-header reveal">
+    <div class="section-eyebrow">Culinary Excellence</div>
+    <h2 class="section-title">Our <em>Signature</em> Creations</h2>
+  </div>
+
+  <div style="text-align:center; margin-bottom:50px;">
+    <div class="menu-tabs">
+      <button class="menu-tab active">All</button>
+      <button class="menu-tab">Beverages</button>
+      <button class="menu-tab">Milk Shakes</button>
+      <button class="menu-tab">Starters</button>
+      <button class="menu-tab">Mains</button>
+      <button class="menu-tab">Desserts</button>
+    </div>
+  </div>
+
+  <div class="menu-grid reveal">
+    <!-- Coffee -->
+    <div class="menu-item" data-category="beverages">
+      <img src="images/1.jpg" alt="Signature Latte">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Signature</span>
+        <div class="menu-item-name">Rosette Latte</div>
+        <div class="menu-item-desc">Our signature pour — velvety single-origin espresso with hand-textured microfoam and a delicate rosette.</div>
+        <div class="menu-price">
+          ₹ 280
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Chocolate Milkshake -->
+    <div class="menu-item" data-category="milk-shakes">
+      <img src="images/3.jpg" alt="Chocolate Shake">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Bestseller</span>
+        <div class="menu-item-name">Champion Shake</div>
+        <div class="menu-item-desc">Indulgent Belgian chocolate milkshake with truffle pearls, choco drizzle, and a cloud of Chantilly cream.</div>
+        <div class="menu-price">
+          ₹ 380
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Fried Bites -->
+    <div class="menu-item" data-category="starters">
+      <img src="images/4.jpg" alt="Fried Gnocchi">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Chef's Special</span>
+        <div class="menu-item-name">Golden Gnocchi</div>
+        <div class="menu-item-desc">Pan-fried potato gnocchi with parmesan shavings, red sauce, and a crispy parmesan tuile garnish.</div>
+        <div class="menu-price">
+          ₹ 420
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Matcha Latte -->
+    <div class="menu-item" data-category="beverages">
+      <img src="images/This Matcha Espresso Latte combines earthy matcha….jpg" alt="Matcha Latte">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">New</span>
+        <div class="menu-item-name">Matcha Espresso Latte</div>
+        <div class="menu-item-desc">Earthy matcha powder blended with rich espresso, creating a perfect balance of bitter and sweet.</div>
+        <div class="menu-price">
+          ₹ 320
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Strawberry Smoothie -->
+    <div class="menu-item" data-category="milk-shakes">
+      <img src="images/This pretty-in-pink strawberry banana smoothie….jpg" alt="Strawberry Smoothie">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Healthy</span>
+        <div class="menu-item-name">Strawberry Banana Smoothie</div>
+        <div class="menu-item-desc">Fresh strawberries and bananas blended with yogurt, honey, and a splash of almond milk.</div>
+        <div class="menu-price">
+          ₹ 280
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Finger Foods -->
+    <div class="menu-item" data-category="starters">
+      <img src="images/50 Best Finger Foods for Parties, Snacks….jpg" alt="Finger Foods">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Party</span>
+        <div class="menu-item-name">Assorted Finger Foods</div>
+        <div class="menu-item-desc">A selection of bite-sized appetizers perfect for sharing — mini sliders, stuffed mushrooms, and cheese bites.</div>
+        <div class="menu-price">
+          ₹ 400
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Creamy Pasta -->
+    <div class="menu-item" data-category="mains">
+      <img src="images/pexels-fra17k-925000.jpg" alt="Creamy Pasta">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Italian</span>
+        <div class="menu-item-name">Creamy Pasta Alfredo</div>
+        <div class="menu-item-desc">Fettuccine pasta tossed in a rich cream sauce with parmesan, garlic, and herbs.</div>
+        <div class="menu-price">
+          ₹ 550
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Grilled Steak -->
+    <div class="menu-item" data-category="mains">
+      <img src="images/pexels-roman-odintsov-4958852.jpg" alt="Grilled Steak">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Grilled</span>
+        <div class="menu-item-name">Grilled Ribeye Steak</div>
+        <div class="menu-item-desc">Juicy ribeye steak grilled to perfection, served with roasted vegetables and garlic mashed potatoes.</div>
+        <div class="menu-price">
+          ₹ 650
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Seafood Platter -->
+    <div class="menu-item" data-category="mains">
+      <img src="images/pexels-valeriya-32083371.jpg" alt="Seafood Platter">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Seafood</span>
+        <div class="menu-item-name">Seafood Platter</div>
+        <div class="menu-item-desc">Fresh grilled salmon, shrimp, and calamari with lemon herb butter and seasonal sides.</div>
+        <div class="menu-price">
+          ₹ 700
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Double Chocolate Chip -->
+    <div class="menu-item" data-category="desserts">
+      <img src="images/This copycat Starbucks double chocolate chip….jpg" alt="Double Chocolate Chip">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Indulgent</span>
+        <div class="menu-item-name">Double Chocolate Chip Frappuccino</div>
+        <div class="menu-item-desc">Rich chocolate frappuccino with chocolate chips, whipped cream, and chocolate drizzle.</div>
+        <div class="menu-price">
+          ₹ 350
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Special Beverage 1 -->
+    <div class="menu-item" data-category="beverages">
+      <img src="images/pexels-abhishek1199-5511227.jpg" alt="Special Beverage 1">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Beverage</span>
+        <div class="menu-item-name">Special Beverage 1</div>
+        <div class="menu-item-desc">A refreshing and unique cold beverage crafted with premium ingredients.</div>
+        <div class="menu-price">
+          ₹ 320
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Special Beverage 2 -->
+    <div class="menu-item" data-category="beverages">
+      <img src="images/pexels-alexandra-matviets-101599139-32288133.jpg" alt="Special Beverage 2">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Beverage</span>
+        <div class="menu-item-name">Special Beverage 2</div>
+        <div class="menu-item-desc">An exquisite cold drink with a blend of flavors for a delightful experience.</div>
+        <div class="menu-price">
+          ₹ 340
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Special Beverage 3 -->
+    <div class="menu-item" data-category="beverages">
+      <img src="images/pexels-chaitaastic-7353381.jpg" alt="Special Beverage 3">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Beverage</span>
+        <div class="menu-item-name">Special Beverage 3</div>
+        <div class="menu-item-desc">A chilled beverage with fresh ingredients and a unique taste profile.</div>
+        <div class="menu-price">
+          ₹ 330
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Special Beverage 4 -->
+    <div class="menu-item" data-category="beverages">
+      <img src="images/pexels-eyimofe-odunusi-116747863-33481128.jpg" alt="Special Beverage 4">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Beverage</span>
+        <div class="menu-item-name">Special Beverage 4</div>
+        <div class="menu-item-desc">A tropical cold drink perfect for refreshing your palate.</div>
+        <div class="menu-price">
+          ₹ 310
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Caesar Salad -->
+    <div class="menu-item" data-category="starters">
+      <img src="images/pexels-shootsaga-36701485.jpg" alt="Caesar Salad">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Fresh</span>
+        <div class="menu-item-name">Caesar Salad</div>
+        <div class="menu-item-desc">Crisp romaine lettuce with parmesan, croutons, and creamy Caesar dressing.</div>
+        <div class="menu-price">
+          ₹ 350
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Grilled Chicken Burger -->
+    <div class="menu-item" data-category="mains">
+      <img src="images/pexels-kunal-lakhotia-781256899-29173110.jpg" alt="Grilled Chicken Burger">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Juicy</span>
+        <div class="menu-item-name">Grilled Chicken Burger</div>
+        <div class="menu-item-desc">Grilled chicken patty with lettuce, tomato, onion, and special sauce on a brioche bun.</div>
+        <div class="menu-price">
+          ₹ 550
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+    <!-- Tiramisu -->
+    <div class="menu-item" data-category="desserts">
+      <img src="images/pexels-valeriya-27294707.jpg" alt="Tiramisu">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Italian</span>
+        <div class="menu-item-name">Classic Tiramisu</div>
+        <div class="menu-item-desc">Layers of coffee-soaked ladyfingers, mascarpone cream, and cocoa powder.</div>
+        <div class="menu-price">
+          ₹ 400
+          <button class="menu-order-btn">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Featured Row -->
+  <div class="menu-featured reveal">
+    <div class="menu-item menu-featured-main" data-category="starters">
+      <img src="images/6.jpg" alt="Garden Salad Bowl">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Healthy</span>
+        <div class="menu-item-name">Garden Power Bowl</div>
+        <div class="menu-item-desc">A vibrant medley of fresh garden vegetables, olives, cherry tomatoes, and housemade saffron dressing.</div>
+        <div class="menu-price">₹ 360 <button class="menu-order-btn">Order Now</button></div>
+      </div>
+    </div>
+    <div class="menu-item menu-featured-main" data-category="starters">
+      <img src="images/7.jpg" alt="Eggs Benedict">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Brunch</span>
+        <div class="menu-item-name">R Eggs Benedict</div>
+        <div class="menu-item-desc">Perfectly poached eggs on sourdough, blanched greens, hollandaise sauce with a roasted cherry tomato and lime.</div>
+        <div class="menu-price">₹ 480 <button class="menu-order-btn">Order Now</button></div>
+      </div>
+    </div>
+    <div class="menu-item menu-featured-main" data-category="starters">
+      <img src="images/4.jpg" alt="Calamari">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Starter</span>
+        <div class="menu-item-name">Crispy Calamari</div>
+        <div class="menu-item-desc">Beer-battered calamari rings, golden fried to perfection, served with house marinara and a charred lime wedge.</div>
+        <div class="menu-price">₹ 440 <button class="menu-order-btn">Order Now</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main course row -->
+  <div class="menu-featured reveal" style="margin-top:2px;">
+    <div class="menu-item menu-featured-main" data-category="mains" style="grid-column:span 1;">
+      <img src="images/8.jpg" alt="Chicken Risotto">
+      <div class="menu-item-overlay"></div>
+      <div class="menu-item-info">
+        <span class="menu-badge">Main Course</span>
+        <div class="menu-item-name">Grilled Chicken Risotto</div>
+        <div class="menu-item-desc">Char-grilled chicken leg quarter, pea and herb risotto, with a delicate parmesan lace and rosemary jus.</div>
+        <div class="menu-price">₹ 620 <button class="menu-order-btn">Order Now</button></div>
+      </div>
+    </div>
+    <div class="menu-item menu-featured-main" data-category="mains" style="grid-column:span 2;">
+      <img src="images/2.jpg" alt="Interior">
+      <div class="menu-item-overlay" style="background:linear-gradient(to right, rgba(10,10,10,0.9) 30%, transparent 100%)"></div>
+      <div class="menu-item-info" style="max-width:400px;">
+        <span class="menu-badge">Experience</span>
+        <div class="menu-item-name">Private Dining</div>
+        <div class="menu-item-desc">Host your team celebrations, corporate events, or special occasions in our private dining suites with dedicated service.</div>
+        <div class="menu-price" style="margin-top:10px;">
+          <a href="#reservation" class="menu-order-btn" style="opacity:1;transform:none; padding:10px 22px; font-size:11px;">Enquire Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="text-align:center; margin-top:50px;" class="reveal">
+    <a href="#reservation" class="btn-primary">View Full Menu & Order</a>
+  </div>
+</section>
+
+<!-- SPORTS SECTION -->
+<section id="sports">
+  <div class="sports-bg"></div>
+  <div class="sports-content">
+    <div class="sports-header reveal">
+      <div class="section-eyebrow">Sports Hub</div>
+      <h2 class="section-title">The Ultimate <em>Fan Experience</em></h2>
+      <p class="section-desc" style="margin:0 auto; text-align:center;">12 ultra-high-definition screens. Dolby Atmos surround sound. Never miss a moment of the action.</p>
+    </div>
+    <div class="sports-channels reveal">
+      <div class="channel-card">
+        <span class="channel-icon">🏏</span>
+        <div class="channel-name">Cricket</div>
+        <div class="channel-count">IPL · World Cup · Test Series</div>
+      </div>
+      <div class="channel-card">
+        <span class="channel-icon">⚽</span>
+        <div class="channel-name">Football</div>
+        <div class="channel-count">EPL · La Liga · Champions League</div>
+      </div>
+      <div class="channel-card">
+        <span class="channel-icon">🏀</span>
+        <div class="channel-name">Basketball</div>
+        <div class="channel-count">NBA · EuroLeague · FIBA</div>
+      </div>
+      <div class="channel-card">
+        <span class="channel-icon">🏎️</span>
+        <div class="channel-name">Motorsport</div>
+        <div class="channel-count">Formula 1 · MotoGP · WRC</div>
+      </div>
+    </div>
+    <div class="sports-screens reveal">
+      <div class="screens-text">
+        <div class="section-eyebrow">Our Setup</div>
+        <h3 style="font-family:'Playfair Display',serif; font-size:32px; font-weight:700; color:var(--warm-white); margin-bottom:14px;">12 Screens. <em style="color:var(--gold); font-style:italic;">One Roof.</em></h3>
+        <p style="font-family:'Cormorant Garamond',serif; font-size:17px; color:rgba(245,240,232,0.65); line-height:1.8; margin-bottom:24px;">Premium 4K LED displays arranged across the main hall, bar area, and terrace. Our Dolby Atmos sound system immerses you in every cheer, every goal, every boundary.</p>
+        <a href="#reservation" class="btn-primary" style="font-size:11px; padding:12px 28px;">Reserve for Match Day</a>
+      </div>
+      <div class="screens-visual">
+        <div class="screen-rect large">📺</div>
+        <div class="screen-rect">📺</div>
+        <div class="screen-rect">📺</div>
+        <div class="screen-rect large">📺</div>
+        <div class="screen-rect">📺</div>
+        <div class="screen-rect">📺</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header reveal">
+    <div class="section-eyebrow">Our World</div>
+    <h2 class="section-title">A Glimpse into <em>R Cafe</em></h2>
+  </div>
+  <div class="gallery-scroll-container">
+    <div class="gallery-track">
+      <!-- First set -->
+      <div class="gallery-item">
+        <img src="images/1.jpg" alt="Artisan Coffee">
+        <div class="gallery-item-overlay"><span class="gallery-icon">☕</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/2.jpg" alt="Cafe Interior">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🏛️</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/3.jpg" alt="Chocolate Shake">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🍫</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/4.jpg" alt="Gnocchi">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🍽️</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/5.jpg" alt="Evening Ambiance">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🌿</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/6.jpg" alt="Salad Bowl">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🥗</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/7.jpg" alt="Eggs Benedict">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🍳</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/8.jpg" alt="Chicken Risotto">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🍗</span></div>
+      </div>
+      <!-- Duplicate for infinite scroll -->
+      <div class="gallery-item">
+        <img src="images/1.jpg" alt="Artisan Coffee">
+        <div class="gallery-item-overlay"><span class="gallery-icon">☕</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/2.jpg" alt="Cafe Interior">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🏛️</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/3.jpg" alt="Chocolate Shake">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🍫</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/4.jpg" alt="Gnocchi">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🍽️</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/5.jpg" alt="Evening Ambiance">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🌿</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/6.jpg" alt="Salad Bowl">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🥗</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/7.jpg" alt="Eggs Benedict">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🍳</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/8.jpg" alt="Chicken Risotto">
+        <div class="gallery-item-overlay"><span class="gallery-icon">🍗</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation">
+  <div class="reservation-content">
+    <div class="reservation-info reveal-left">
+      <div class="section-eyebrow">Book a Table</div>
+      <h2 class="section-title">Reserve Your <em>Experience</em></h2>
+      <p class="section-desc">Secure your seats for an unforgettable evening of fine food, live sports, and impeccable service.</p>
+      <div class="res-features">
+        <div class="res-feature">
+          <div class="res-feature-icon">🗓️</div>
+          <div class="res-feature-text">
+            <div class="title">Instant Confirmation</div>
+            <div class="desc">Receive your booking confirmation within minutes via email and WhatsApp.</div>
+          </div>
+        </div>
+        <div class="res-feature">
+          <div class="res-feature-icon">🏆</div>
+          <div class="res-feature-text">
+            <div class="title">Match Day Packages</div>
+            <div class="desc">Special curated food & beverage packages for live sporting events.</div>
+          </div>
+        </div>
+        <div class="res-feature">
+          <div class="res-feature-icon">🎉</div>
+          <div class="res-feature-text">
+            <div class="title">Private Events</div>
+            <div class="desc">Celebrate birthdays, corporate events, and team gatherings with us.</div>
+          </div>
+        </div>
+        <div class="res-feature">
+          <div class="res-feature-icon">📞</div>
+          <div class="res-feature-text">
+            <div class="title">Dedicated Host</div>
+            <div class="desc">A personal host assigned to ensure your experience is flawless.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="res-form reveal-right">
+      <h3>Make a Reservation</h3>
+      <p>Fill in your details and we'll take care of the rest.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+91 XXXXX XXXXX">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date">
+        </div>
+        <div class="form-group">
+          <label>Time</label>
+          <input type="time" value="19:00">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Guests</label>
+          <select>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option selected>3-4 Guests</option>
+            <option>5-6 Guests</option>
+            <option>7-10 Guests</option>
+            <option>Private Event (10+)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Occasion</label>
+          <select>
+            <option>Casual Dining</option>
+            <option>Match Screening</option>
+            <option>Birthday Celebration</option>
+            <option>Corporate Event</option>
+            <option>Anniversary</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Special Requests</label>
+        <textarea placeholder="Dietary requirements, seating preferences, or special arrangements..."></textarea>
+      </div>
+      <button class="btn-reserve" onclick="handleReservation(this)">✦ Confirm Reservation</button>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="testimonials-header reveal">
+    <div class="section-eyebrow">Guest Stories</div>
+    <h2 class="section-title">What Our <em>Champions</em> Say</h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"Watching the IPL final here was an experience unlike any other. The food was extraordinary, the screens were massive, and the energy in the room was electric. R Cafe has redefined sports dining in Chennai."</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">A</div>
+        <div>
+          <div class="author-name">Arjun Sharma</div>
+          <div class="author-title">Cricket Enthusiast · Chennai</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal" style="transition-delay:0.15s">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"The chicken risotto is hands down the best I've had outside of Italy. The ambiance — with the living green wall and warm lighting — makes you feel like you're dining in a five-star resort. Exceptional service."</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">P</div>
+        <div>
+          <div class="author-name">Priya Nair</div>
+          <div class="author-title">Food Blogger · Lifestyle Writer</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal" style="transition-delay:0.3s">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"Celebrated our company's quarterly win here with a team of 18. The event team was flawless — custom menu, reserved seating, and the Champions League playing in the background. Perfect corporate evening."</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">K</div>
+        <div>
+          <div class="author-name">Karthik Rajan</div>
+          <div class="author-title">CEO · TechVentures India</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS & LOCATION -->
+<section id="location">
+  <div style="max-width:1300px; margin:0 auto;">
+    <div class="section-eyebrow reveal">Find Us</div>
+    <h2 class="section-title reveal">Visit <em>R Cafe</em></h2>
+  </div>
+  <div class="location-grid" style="margin-top:50px;">
+    <div class="hours-card reveal-left">
+      <div class="hours-title"><span class="icon">🕐</span> Opening Hours</div>
+      <div class="hours-list">
+        <div class="hours-item">
+          <span class="hours-day">Monday</span>
+          <span class="hours-time">11:00 AM – 11:00 PM</span>
+        </div>
+        <div class="hours-item">
+          <span class="hours-day">Tuesday</span>
+          <span class="hours-time">11:00 AM – 11:00 PM</span>
+        </div>
+        <div class="hours-item">
+          <span class="hours-day">Wednesday</span>
+          <span class="hours-time">11:00 AM – 11:00 PM</span>
+        </div>
+        <div class="hours-item today">
+          <span class="hours-day">Thursday <span class="today-badge">Today</span></span>
+          <span class="hours-time">11:00 AM – 12:00 AM</span>
+        </div>
+        <div class="hours-item">
+          <span class="hours-day">Friday</span>
+          <span class="hours-time">11:00 AM – 1:00 AM</span>
+        </div>
+        <div class="hours-item">
+          <span class="hours-day">Saturday</span>
+          <span class="hours-time">10:00 AM – 1:00 AM</span>
+        </div>
+        <div class="hours-item">
+          <span class="hours-day">Sunday</span>
+          <span class="hours-time">10:00 AM – 11:00 PM</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-card reveal-right">
+      <div class="map-placeholder" style="background: url('images/2.jpg') center/cover; position:relative;">
+        <div style="position:absolute;inset:0;background:rgba(10,10,10,0.65);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;">
+          <div class="map-icon">📍</div>
+          <div style="font-size:14px; font-weight:600; letter-spacing:3px; text-transform:uppercase; color:var(--gold);">Thoothukudi, Tamil Nadu</div>
+          <a href="https://maps.google.com" target="_blank" class="btn-primary" style="font-size:11px; padding:10px 24px; margin-top:8px;">Open in Maps</a>
+        </div>
+      </div>
+      <div class="map-info">
+        <div class="map-info-item">
+          <div class="map-info-icon">📍</div>
+          <div class="map-info-text">
+            <div class="label">Address</div>
+            <div class="value">R Sports & Cafe, Thoothukudi, Tamil Nadu, India</div>
+          </div>
+        </div>
+        <div class="map-info-item">
+          <div class="map-info-icon">📞</div>
+          <div class="map-info-text">
+            <div class="label">Phone</div>
+            <div class="value"><a href="tel:+919486812326">+91 94868 12326</a></div>
+          </div>
+        </div>
+        <div class="map-info-item">
+          <div class="map-info-icon">✉️</div>
+          <div class="map-info-text">
+            <div class="label">Email</div>
+            <div class="value"><a href="mailto:rsportscafe@gmail.com">rsportscafe@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="map-info-item">
+          <div class="map-info-icon">📱</div>
+          <div class="map-info-text">
+            <div class="label">WhatsApp</div>
+            <div class="value"><a href="https://wa.me/919486812326">Chat with Us</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<div id="newsletter">
+  <div class="newsletter-content reveal">
+    <div class="section-eyebrow" style="justify-content:center;">Stay Connected</div>
+    <h2 class="newsletter-title">Join the <em>R Club</em></h2>
+    <p class="newsletter-desc">Get early access to match day offers, seasonal menu launches, exclusive events, and member privileges.</p>
+    <div class="newsletter-form">
+      <input type="email" class="newsletter-input" placeholder="Your email address">
+      <button class="newsletter-btn">Subscribe</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo-area">
+        <a href="#" class="nav-logo" style="text-decoration:none;">
+          <div class="logo-emblem"><span class="logo-r">R</span></div>
+          <div class="logo-text">
+            <span class="logo-name">R CAFE</span>
+            <span class="logo-sub">Sports &amp; Dining</span>
+          </div>
+        </a>
+      </div>
+      <p class="footer-desc">Tuty's most celebrated sports dining destination — where culinary artistry meets the passion of live sport.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">📸</a>
+        <a href="#" class="social-link">👥</a>
+        <a href="#" class="social-link">🐦</a>
+        <a href="#" class="social-link">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul class="footer-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#sports">Sports Hub</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Experience</h4>
+      <ul class="footer-links">
+        <li><a href="#reservation">Book a Table</a></li>
+        <li><a href="#">Private Events</a></li>
+        <li><a href="#">Match Day Packages</a></li>
+        <li><a href="#">Gift Cards</a></li>
+        <li><a href="#">Loyalty Rewards</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Info</h4>
+      <ul class="footer-links">
+        <li><a href="#location">Location & Hours</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Franchise</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copyright">© 2024 R Sports & Cafe. All rights reserved.</div>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- SUCCESS TOAST -->
+<div id="toast" style="position:fixed; bottom:30px; right:30px; z-index:99999; background:var(--dark2); border:1px solid var(--gold); border-radius:6px; padding:20px 28px; transform:translateY(100px); opacity:0; transition:all 0.4s; max-width:320px;">
+  <div style="font-size:24px; margin-bottom:8px;">✅</div>
+  <div style="font-size:14px; font-weight:700; color:var(--warm-white); margin-bottom:4px;">Reservation Confirmed!</div>
+  <div style="font-size:13px; color:rgba(245,240,232,0.6); font-family:'Cormorant Garamond',serif;">We'll WhatsApp your confirmation shortly. See you soon! 🏆</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
